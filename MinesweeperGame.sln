@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34202.233
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinesweeperClasses", "MinesweeperClasses\MinesweeperClasses.csproj", "{1CF586BB-C1D3-4C49-8B72-B405F269CD64}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinesweeperConsole", "MinesweeperConsole\MinesweeperConsole.csproj", "{33EFAC59-5269-4B0C-A2EB-F198896C7016}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1CF586BB-C1D3-4C49-8B72-B405F269CD64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CF586BB-C1D3-4C49-8B72-B405F269CD64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CF586BB-C1D3-4C49-8B72-B405F269CD64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CF586BB-C1D3-4C49-8B72-B405F269CD64}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33EFAC59-5269-4B0C-A2EB-F198896C7016}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33EFAC59-5269-4B0C-A2EB-F198896C7016}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33EFAC59-5269-4B0C-A2EB-F198896C7016}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33EFAC59-5269-4B0C-A2EB-F198896C7016}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD2A8FE8-8C02-4EB3-9ED5-896993C8C0D9}
+	EndGlobalSection
+EndGlobal
